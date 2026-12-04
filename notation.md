@@ -1,5 +1,7 @@
 # Notation
+
 ## Chapter 2
+
 * $[\cdot]_{\times}: \mathbb R\mapsto \mathfrak{so}(2), \mathbb R^3\mapsto \mathfrak{so}(3)$: maps a scalar/vector to its skew-symmetric matrix. $\vee(\cdot):\mathfrak{so}(2)\mapsto\mathbb R,\ \mathfrak{so}(3)\mapsto\mathbb R^3$ is the inverse (also written $\vee_\times$). `skew` and `vex` in the toolbox.
 * Three-angle representation (eg Euler or Cardan angles): $\mathbf\Gamma=(\phi,\theta,\psi)\in(\mathbf S^1)^3$.
 * $\mathrm{SO}(n)$: special orthogonal group; any rotation matrix $\mathbf R\in\mathrm{SO}(n)$ satisfies $\det\mathbf R=1$. Since $\mathrm{SO}(n)$ is a normal subgroup of $\mathrm O(n)$, it also satisfies $\mathbf R^\top\mathbf R=\mathbf I$. The group operation is matrix multiplication; it is non-abelian for $n>2$. 
@@ -12,9 +14,13 @@
 * $\mathcal C$: configuration space; $\mathbf q\in\mathcal C$ is a configuration and $N=\dim\mathcal C$ is the number of degrees of freedom. $\mathcal T$ denotes task space.
 
 ## Chapter 3
+
 * ${}^{A}\boldsymbol\omega_{B}$: angular velocity of frame $\{B\}$ relative to $\{A\}$; ${}^{A}\mathbf v_{B}={}^{A}\dot{\mathbf t}_{B}$ is its linear velocity. The spatial velocity is ${}^{A}\boldsymbol\nu_{B}=({}^{A}\mathbf v_{B},{}^{A}\boldsymbol\omega_{B})\in\mathbb R^6$; this is sometimes called a twist, but differs from the Chapter 2 screw twist.
 * $\mathbf J(\cdot)$: Jacobian/interaction matrix for transforming spatial velocities based on relative orientation. $\operatorname{Ad}(\mathbf T)$ is the adjoint matrix for transforming spatial velocities between rigidly attached frames.
 * $\delta_t$: time step. $\mathbf R^\Delta$ and $\mathbf T^\Delta$ denote incremental rotation and pose; $\boldsymbol\delta=(\mathbf t^\Delta,\mathbf r^\Delta)\in\mathbb R^6$ is the corresponding small spatial displacement.
 * $\mathbf f$: force; $\boldsymbol\tau$ or $\mathbf m$: torque/moment; $\mathbf w=(\mathbf f,\mathbf m)\in\mathbb R^6$ is a wrench. ${}^{B}\mathbf J_B$ denotes the rotational inertia tensor of body $B$.
 * $\mathbf q(t)$: configuration trajectory; $\dot{\mathbf q}$ and $\ddot{\mathbf q}$ are its velocity and acceleration. $T$ denotes the trajectory duration.
 * $\xi(s)=\sigma(\xi_0,\xi_1,s)$ interpolates between orientations, with $s\in[0,1]$ and endpoint values $\xi_0,\xi_1$. Slerp is spherical linear interpolation between unit quaternions.
+* ${}^B\omega_B^\#$: for a triaxial gyroscope, this is the angular velocity vector measured in the body frame $\{B\}$, where $x^\#$ denotes a value of $x$ measured by a sensor.
+* $\hat\xi$: the hat explicitly indicates estimation of orientation. Similarly for specific representations, $\hat R$ for a rotation matrix.
+* ${}^B\mathbf a_B^\#$: for a triaxial accelerometer, this is the acceleration vector measured in the body frame $\{B\}$.
