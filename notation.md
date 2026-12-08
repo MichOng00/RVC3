@@ -24,3 +24,17 @@
 * ${}^B\omega_B^\#$: for a triaxial gyroscope, this is the angular velocity vector measured in the body frame $\{B\}$, where $x^\#$ denotes a value of $x$ measured by a sensor.
 * $\hat\xi$: the hat explicitly indicates estimation of orientation. Similarly for specific representations, $\hat R$ for a rotation matrix.
 * ${}^B\mathbf a_B^\#$: for a triaxial accelerometer, this is the acceleration vector measured in the body frame $\{B\}$.
+* $\boldsymbol\tau$: torque; $\boldsymbol h=\mathbf J\bar\omega\,\hat{\boldsymbol\omega}$ is the angular momentum of a spinning rotor, with inertia $\mathbf J$ and spin speed $\bar\omega$.
+* $\oplus$: composition of orientation estimates or increments; $\ominus$ denotes the inverse relative orientation or inverse composition. $k\in\mathbb N_0$ is a discrete time-step index and $\langle k\rangle$ labels its value.
+* $\boldsymbol\xi_{\Delta}\langle k\rangle$ or ${}^{B}\boldsymbol\xi_{B\langle k+1\rangle}$: an incremental rotation over one time step.
+* $m$: proof mass in an accelerometer; $x_m$ is its displacement, $x_b$ is the sensor-body displacement, $l_0$ is the spring's natural length, $d$ is spring extension, $F_s$ is spring force, and $g$ is local gravitational acceleration.
+* $a^\#=a+g$: accelerometer output, including the sensed apparent acceleration due to gravity; ${}^{0}\boldsymbol a_B$ is body acceleration, or the gravitational acceleration vector, expressed in frame $\{0\}$.
+* ${}^{0}\hat{\boldsymbol R}_B$, ${}^{0}\hat{\boldsymbol v}_B(t)$, ${}^{0}\hat{\boldsymbol p}_B(t)$: estimated body orientation, velocity, and position in frame $\{0\}$. Velocity and position are obtained by integrating acceleration once and twice, respectively.
+* $D$: magnetic declination (variation); $I$: magnetic inclination (dip angle). ${}^{B}\boldsymbol m^\#$ is measured magnetic flux density in the body frame, ${}^{0}\boldsymbol m=B(\cos I,0,\sin I)^\top$ is the field in the local inertial frame, and $B$ is its flux-density magnitude.
+* ${}^\mathrm{tn}\hat\gamma$: estimated true-heading yaw after correcting magnetic heading $\hat\gamma$ for declination.
+* $s$: sensor scale factor; $b$: sensor bias or offset; $\varepsilon$: random sensor noise. A common sensor model is $x^\#=sx+b+\varepsilon$.
+* $k_P>0$, $k_I>0$: proportional and integral gains in the explicit complementary filter.
+* $\hat{\boldsymbol b}\langle k\rangle$: estimated gyroscope bias; $\boldsymbol\sigma_R\langle k\rangle$: orientation error from comparing predicted and measured reference vectors.
+* ${}^{B}\boldsymbol v_i^\#\langle k\rangle$: measured $i$-th reference vector in the body frame; ${}^{B}\boldsymbol v_i\langle k\rangle=(\ominus{}^{0}\hat{\boldsymbol\xi}_{B\langle k\rangle})\cdot{}^{0}\boldsymbol v_i$ is its predicted body-frame direction. $k_i$ is the weight for that vector in the orientation-error sum.
+* ${}^{0}\boldsymbol g$: gravitational acceleration vector in frame $\{0\}$ (for the convention used here, ${}^{0}\boldsymbol g=(0,0,g)^\top$); ${}^{0}\boldsymbol a^\#$ is the total measured acceleration due to gravity and motion.
+* $\alpha,\beta,\gamma$: roll, pitch, and yaw angles in ZYX notation; $\hat\alpha,\hat\beta,\hat\gamma$ are their estimates. Sensor fusion uses $\boldsymbol\sigma_R=\sum k_i({}^{B}\boldsymbol v_i^\#\times{}^{B}\boldsymbol v_i)$ to correct orientation.
