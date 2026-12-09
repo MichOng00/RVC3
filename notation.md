@@ -1,4 +1,4 @@
-# Notation
+# Notation and some definitions
 
 ## Chapter 2
 
@@ -38,3 +38,10 @@
 * ${}^{B}\boldsymbol v_i^\#\langle k\rangle$: measured $i$-th reference vector in the body frame; ${}^{B}\boldsymbol v_i\langle k\rangle=(\ominus{}^{0}\hat{\boldsymbol\xi}_{B\langle k\rangle})\cdot{}^{0}\boldsymbol v_i$ is its predicted body-frame direction. $k_i$ is the weight for that vector in the orientation-error sum.
 * ${}^{0}\boldsymbol g$: gravitational acceleration vector in frame $\{0\}$ (for the convention used here, ${}^{0}\boldsymbol g=(0,0,g)^\top$); ${}^{0}\boldsymbol a^\#$ is the total measured acceleration due to gravity and motion.
 * $\alpha,\beta,\gamma$: roll, pitch, and yaw angles in ZYX notation; $\hat\alpha,\hat\beta,\hat\gamma$ are their estimates. Sensor fusion uses $\boldsymbol\sigma_R=\sum k_i({}^{B}\boldsymbol v_i^\#\times{}^{B}\boldsymbol v_i)$ to correct orientation.
+
+## Chapter 4
+
+* For the bicycle model of a mobile wheeled robot, generalised coordinates are $\boldsymbol q = (x,y,\theta)\in\mathcal C$ where $\mathcal C\subset\mathbb R^2\times \mathbf S^1$ is the configuration space.
+* Holonomic constraint: constraint on system that is a function of only coordinates and time $t$. This excludes velocity and any higher derivatives with respect to $t$.
+* Holonomic system: a system in which all constraints are holonomic. Examples: pendulum, robotic arm, gantry crane. Nonexamples: segway, car. Don't need to know either velocities or order that each component moved.
+
